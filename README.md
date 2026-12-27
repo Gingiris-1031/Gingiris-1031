@@ -1,6 +1,6 @@
 <div align="center">
 
-### Iris Wei · Gingiris-1031
+<a href="https://gingiris.com/en?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=banner"><img src="assets/banner.jpg" alt="Iris Wei, startup coach and ex-AFFiNE co-founder and COO. AFFiNE 0 to 33K GitHub stars in 18 months, 30+ Product Hunt #1 Product of the Day launches, 80+ projects coached, US$10M+ raised at AFFiNE." width="100%" /></a>
 
 > **Launch is a measurement problem.**
 > I co-founded AFFiNE and took it from 0 to 33K GitHub stars in 18 months. Now I write down what worked, ship it as free tools and open-source skills, and check which parts still hold up.
@@ -28,24 +28,13 @@
 
 ---
 
-## Receipts
-
-<table align="center">
-<tr>
-<td align="center" width="25%"><strong>0 → 33K</strong><br /><sub>AFFiNE GitHub stars<br />in 18 months</sub></td>
-<td align="center" width="25%"><strong>30+</strong><br /><sub>Product Hunt #1<br />Product of the Day launches</sub></td>
-<td align="center" width="25%"><strong>80+</strong><br /><sub>projects advised<br />2024–2026</sub></td>
-<td align="center" width="25%"><strong>US$10M+</strong><br /><sub>raised at AFFiNE<br />seed to Pre-A</sub></td>
-</tr>
-</table>
-
----
-
 ## What I ship
 
 <table>
 <tr>
 <td width="33%" valign="top">
+
+<a href="https://www.anyrival.com/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=anyrival_shot"><img src="assets/anyrival.jpg" alt="AnyRival homepage: evidence-led competitor research" width="100%" /></a>
 
 **[AnyRival](https://www.anyrival.com/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=anyrival)** · *competitor research*
 
@@ -54,12 +43,16 @@ Enter your site and a competitor. AnyRival collects the public evidence and writ
 </td>
 <td width="33%" valign="top">
 
+<a href="https://tools.gingiris.com/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=tools_shot"><img src="assets/tools.jpg" alt="tools.gingiris.com homepage: free growth tools for going global" width="100%" /></a>
+
 **[tools.gingiris.com](https://tools.gingiris.com/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=tools)** · *free launch tools*
 
 Small tools for one job each: a [GitHub issue form generator](https://tools.gingiris.com/tools/github-issue-generator/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=issue_generator), a [Show HN checker](https://tools.gingiris.com/tools/show-hn-checker/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=show_hn) and a [star tracker](https://tools.gingiris.com/tools/github-star-tracker/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=star_tracker) that shows which day a launch spiked.
 
 </td>
 <td width="33%" valign="top">
+
+<a href="https://gingiris.com/en?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=site_shot"><img src="assets/gingiris.jpg" alt="gingiris.com homepage: Iris Wei, growth advisor" width="100%" /></a>
 
 **[gingiris.com](https://gingiris.com/en?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=site)** · *guides and advisory*
 
@@ -68,6 +61,14 @@ Worked examples for founders: [customer interview template](https://gingiris.com
 </td>
 </tr>
 </table>
+
+---
+
+## Projects I coached
+
+<a href="https://gingiris.com/en?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=client_wall"><img src="assets/clients.png" alt="Logos of selected projects coached by Iris Wei, as shown on gingiris.com, including CAMEL-AI, InsForge, TestSprite, Teable, TinyFish, Wegic, Acontext, OpenAgents, Second Me, KUSE and TANKA" width="100%" /></a>
+
+<sub>Selected clients shown on gingiris.com. Product Hunt launches, open-source growth and go-global work, 2024–2026.</sub>
 
 ---
 
