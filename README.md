@@ -2,8 +2,11 @@
 
 <a href="https://gingiris.com/en?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=banner"><img src="assets/banner.jpg" alt="Iris Wei, startup coach and ex-AFFiNE co-founder and COO. AFFiNE 0 to 33K GitHub stars in 18 months, 30+ Product Hunt #1 Product of the Day launches, 80+ projects coached, US$10M+ raised at AFFiNE." width="100%" /></a>
 
-> **Launch is a measurement problem.**
-> I co-founded AFFiNE and took it from 0 to 33K GitHub stars in 18 months. Now I write down what worked, ship it as free tools and open-source skills, and check which parts still hold up.
+# Iris Wei: Open-Source Growth & Global Launch Advisor
+
+**Iris Wei (Gingiris)** is a startup coach based in Hangzhou and the former co-founder & COO of AFFiNE, which grew from 0 to 33K GitHub stars in 18 months. Her track record includes 30+ Product Hunt #1 Product of the Day launches and 80+ projects coached on open-source growth and global launches. She now builds [AnyRival](https://www.anyrival.com/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=intro).
+
+> **Launch is a measurement problem.** Now I write down what worked, ship it as free tools and open-source skills, and check which parts still hold up.
 
 <br />
 
@@ -68,7 +71,7 @@ Worked examples for founders: [customer interview template](https://gingiris.com
 
 <a href="https://gingiris.com/en?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=client_wall"><img src="assets/clients.png" alt="Logos of selected projects coached by Iris Wei, as shown on gingiris.com, including CAMEL-AI, InsForge, TestSprite, Teable, TinyFish, Wegic, Acontext, OpenAgents, Second Me, KUSE and TANKA" width="100%" /></a>
 
-<sub>Selected clients shown on gingiris.com. Product Hunt launches, open-source growth and go-global work, 2024–2026.</sub>
+Selected clients shown on [gingiris.com](https://gingiris.com/en?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=client_list), 2024–2026: ACE STUDIO, Acontext, Actionbook, ALL TIME, Ancher, Astorie, Boltzbit, Bonjour!, BoomCut, BUDDIE, CAMEL-AI, ChatExcel, ClackyAI, Clipto, ColaOS, CoreSpeed, Creatly, Datastrato, EEZYCOLLAB, Eigent, Einsia, ElecNest, Gradient, 观猹, Hypit, InsForge, Junior, KIGLAND, 昆山杜克大学创新创业中心, KUSA, KUSE, Leapility, ListenHub, Medeo, memU, Mizzen AI, MolyPix.AI, Narya.ai, Nomofly, OpenAgents, OpenCreator, OrcaRouter, PaperGen, Persom, Questflow, ring2.ai, Second Me, 商汤科技, 商汤小浣熊, Sheet0, Spark Lab, SpatialWalk, Storyflow, Synapuff, TANKA, Teable, TestSprite, TinyFish, TraceRoot, Trickle, Verdent, 万象有灵, Wegic, Zopi.
 
 ---
 
