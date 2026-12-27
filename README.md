@@ -1,16 +1,111 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Gingiris-1031/Gingiris-1031** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Iris Wei · Gingiris-1031
 
-Here are some ideas to get you started:
+> **Launch is a measurement problem.**
+> I co-founded AFFiNE and took it from 0 to 33K GitHub stars in 18 months. Now I write down what worked, ship it as free tools and open-source skills, and check which parts still hold up.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br />
+
+[![Website](https://img.shields.io/badge/Website-gingiris.com-111111)](https://gingiris.com/en?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=badge)
+[![AnyRival](https://img.shields.io/badge/Building-AnyRival-2563EB)](https://www.anyrival.com/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=badge)
+[![X](https://img.shields.io/badge/X-@WeiYipei-000000?logo=x&logoColor=white)](https://x.com/WeiYipei)
+[![Email](https://img.shields.io/badge/Email-iris.wei@gingiris.com-EA4335?logo=gmail&logoColor=white)](mailto:iris.wei@gingiris.com)
+
+</div>
+
+---
+
+## The arc
+
+**2020.** I left a PhD at the University of Edinburgh to start a company. It began as an academic editor and, in December 2021, pivoted into an all-in-one Notion alternative.
+
+**August 2022.** We open-sourced it as **AFFiNE**. It reached 1K stars in 72 hours, 6K in 7 days and 10K in 43 days, and went on to 33K by the time I left in 2024. Over four years we raised more than US$10M, from seed to Pre-A.
+
+**2024 onwards.** I started advising founders on open-source launches, Product Hunt and going global. Each project taught me the same lesson: the launch spike is easy to celebrate and hard to explain. So I began recording which channel, which post and which day each result came from.
+
+**Find out what worked. Write it down. Turn it into a tool.**
+
+---
+
+## Receipts
+
+<table align="center">
+<tr>
+<td align="center" width="25%"><strong>0 → 33K</strong><br /><sub>AFFiNE GitHub stars<br />in 18 months</sub></td>
+<td align="center" width="25%"><strong>30+</strong><br /><sub>Product Hunt #1<br />Product of the Day launches</sub></td>
+<td align="center" width="25%"><strong>80+</strong><br /><sub>projects advised<br />2024–2026</sub></td>
+<td align="center" width="25%"><strong>US$10M+</strong><br /><sub>raised at AFFiNE<br />seed to Pre-A</sub></td>
+</tr>
+</table>
+
+---
+
+## What I ship
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**[AnyRival](https://www.anyrival.com/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=anyrival)** · *competitor research*
+
+Enter your site and a competitor. AnyRival collects the public evidence and writes a growth plan with the gaps marked as gaps. Start with the free [organic traffic checker](https://www.anyrival.com/tools/website-traffic-checker?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=traffic_check).
+
+</td>
+<td width="33%" valign="top">
+
+**[tools.gingiris.com](https://tools.gingiris.com/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=tools)** · *free launch tools*
+
+Small tools for one job each: a [GitHub issue form generator](https://tools.gingiris.com/tools/github-issue-generator/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=issue_generator), a [Show HN checker](https://tools.gingiris.com/tools/show-hn-checker/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=show_hn) and a [star tracker](https://tools.gingiris.com/tools/github-star-tracker/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=star_tracker) that shows which day a launch spiked.
+
+</td>
+<td width="33%" valign="top">
+
+**[gingiris.com](https://gingiris.com/en?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=site)** · *guides and advisory*
+
+Worked examples for founders: [customer interview template](https://gingiris.com/en/insights/customer-interview-template-startups?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=interview), AI pricing and creator rates, plus the [complete growth library](https://gingiris.com/en/learning?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=library). 中文读者请看[中文站](https://gingiris.com/zh?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=site_zh)。
+
+</td>
+</tr>
+</table>
+
+---
+
+## Open source
+
+The same playbooks, packaged so Claude Code, Cursor and other agents can run them.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**[gingiris-skills](https://github.com/Gingiris-1031/gingiris-skills)**
+![stars](https://img.shields.io/github/stars/Gingiris-1031/gingiris-skills?style=flat-square&label=stars)
+
+Skills for Product Hunt launches, open-source growth, SEO/GEO and user interviews. Each one ships with a complete worked example and the evidence standard it follows.
+
+</td>
+<td width="33%" valign="top">
+
+**[gr-competitor](https://github.com/Gingiris-1031/gr-competitor)**
+![stars](https://img.shields.io/github/stars/Gingiris-1031/gr-competitor?style=flat-square&label=stars)
+
+A competitor deep scan for Claude Code: positioning, pricing, channels and traffic, with every claim linked to a source.
+
+</td>
+<td width="33%" valign="top">
+
+**[growth-tools](https://github.com/Gingiris-1031/growth-tools)**
+![stars](https://img.shields.io/github/stars/Gingiris-1031/growth-tools?style=flat-square&label=stars)
+
+Source of tools.gingiris.com: the GitHub issue form generator, Show HN checker and star tracker, plus the launch guides behind them.
+
+</td>
+</tr>
+</table>
+
+Also maintained: [gr-readme](https://github.com/Gingiris-1031/gr-readme), a Claude Code skill for writing a README a stranger understands in three seconds.
+
+---
+
+<p align="center"><sub>Based in Hangzhou · 中文 / English · <a href="https://gingiris.com/en?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=footer">gingiris.com</a></sub></p>
