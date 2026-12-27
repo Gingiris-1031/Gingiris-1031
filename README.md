@@ -69,9 +69,85 @@ Worked examples for founders: [customer interview template](https://gingiris.com
 
 ## Projects I coached
 
-<a href="https://gingiris.com/en?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=client_wall"><img src="assets/clients.png" alt="Logos of selected projects coached by Iris Wei, as shown on gingiris.com, including CAMEL-AI, InsForge, TestSprite, Teable, TinyFish, Wegic, Acontext, OpenAgents, Second Me, KUSE and TANKA" width="100%" /></a>
+*Selected clients shown on [gingiris.com](https://gingiris.com/en?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=client_wall), 2024–2026: Product Hunt launches, open-source growth and go-global work. Logos for illustration, not endorsements.*
 
-Selected clients shown on [gingiris.com](https://gingiris.com/en?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=client_list), 2024–2026: ACE STUDIO, Acontext, Actionbook, ALL TIME, Ancher, Astorie, Boltzbit, Bonjour!, BoomCut, BUDDIE, CAMEL-AI, ChatExcel, ClackyAI, Clipto, ColaOS, CoreSpeed, Creatly, Datastrato, EEZYCOLLAB, Eigent, Einsia, ElecNest, Gradient, 观猹, Hypit, InsForge, Junior, KIGLAND, 昆山杜克大学创新创业中心, KUSA, KUSE, Leapility, ListenHub, Medeo, memU, Mizzen AI, MolyPix.AI, Narya.ai, Nomofly, OpenAgents, OpenCreator, OrcaRouter, PaperGen, Persom, Questflow, ring2.ai, Second Me, 商汤科技, 商汤小浣熊, Sheet0, Spark Lab, SpatialWalk, Storyflow, Synapuff, TANKA, Teable, TestSprite, TinyFish, TraceRoot, Trickle, Verdent, 万象有灵, Wegic, Zopi.
+<table align="center">
+  <tr>
+    <td align="center"><a href="https://acestudio.ai/"><img src="assets/logos/ace-studio.png" width="104" alt="ACE Studio" /></a></td>
+    <td align="center"><a href="https://actionbook.app/"><img src="assets/logos/actionbook.png" width="104" alt="Actionbook" /></a></td>
+    <td align="center"><a href="https://ancher.ai/"><img src="assets/logos/ancher.png" width="104" alt="Ancher" /></a></td>
+    <td align="center"><a href="https://astorie.ai/"><img src="assets/logos/astorie.png" width="104" alt="Astorie" /></a></td>
+    <td align="center"><a href="https://boltzbit.com/"><img src="assets/logos/boltzbit.png" width="104" alt="Boltzbit" /></a></td>
+    <td align="center"><a href="https://bonjour.bio/"><img src="assets/logos/bonjour.png" width="104" alt="Bonjour!" /></a></td>
+    <td align="center"><a href="https://github.com/Buddie-AI/Buddie"><img src="assets/logos/buddie.png" width="104" alt="BUDDIE" /></a></td>
+    <td align="center"><a href="https://www.camel-ai.org/"><img src="assets/logos/camel-ai.png" width="104" alt="CAMEL-AI" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://www.chatexcel.com/"><img src="assets/logos/chatexcel.png" width="104" alt="ChatExcel" /></a></td>
+    <td align="center"><a href="https://clipto.ai/"><img src="assets/logos/clipto.png" width="104" alt="Clipto" /></a></td>
+    <td align="center"><a href="https://colaos.ai/"><img src="assets/logos/colaos.png" width="104" alt="ColaOS" /></a></td>
+    <td align="center"><a href="https://corespeed.io/"><img src="assets/logos/corespeed.png" width="104" alt="CoreSpeed" /></a></td>
+    <td align="center"><a href="https://creatly.ai/"><img src="assets/logos/creatly.png" width="104" alt="Creatly" /></a></td>
+    <td align="center"><a href="https://datastrato.ai/"><img src="assets/logos/datastrato.png" width="104" alt="Datastrato" /></a></td>
+    <td align="center"><a href="https://www.eezycollab.com/"><img src="assets/logos/eezycollab.png" width="104" alt="EezyCollab" /></a></td>
+    <td align="center"><a href="https://www.eigent.ai/"><img src="assets/logos/eigent.png" width="104" alt="Eigent" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://einsia.ai/"><img src="assets/logos/einsia.png" width="104" alt="Einsia" /></a></td>
+    <td align="center"><a href="https://www.elecnest.ai/"><img src="assets/logos/elecnest.png" width="104" alt="ElecNest" /></a></td>
+    <td align="center"><a href="https://gradient.network/"><img src="assets/logos/gradient.png" width="104" alt="Gradient" /></a></td>
+    <td align="center"><a href="https://watcha.cn/"><img src="assets/logos/watcha.png" width="104" alt="观猹 Watcha" /></a></td>
+    <td align="center"><a href="https://hypit.ai/"><img src="assets/logos/hypit.png" width="104" alt="Hypit" /></a></td>
+    <td align="center"><a href="https://insforge.dev/"><img src="assets/logos/insforge.png" width="104" alt="InsForge" /></a></td>
+    <td align="center"><a href="https://junior.so/"><img src="assets/logos/junior.png" width="104" alt="Junior" /></a></td>
+    <td align="center"><a href="https://kig.land/"><img src="assets/logos/kigland.png" width="104" alt="KIGLAND" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://ine.dukekunshan.edu.cn/"><img src="assets/logos/dku-ine.png" width="104" alt="DKU Innovation & Entrepreneurship" /></a></td>
+    <td align="center"><a href="https://kusart.com/"><img src="assets/logos/kusart.png" width="104" alt="KusArt (KUSA)" /></a></td>
+    <td align="center"><a href="https://www.kuse.ai/"><img src="assets/logos/kuse.png" width="104" alt="Kuse" /></a></td>
+    <td align="center"><a href="https://leapility.com/"><img src="assets/logos/leapility.png" width="104" alt="Leapility" /></a></td>
+    <td align="center"><a href="https://listenhub.ai/"><img src="assets/logos/listenhub.png" width="104" alt="ListenHub" /></a></td>
+    <td align="center"><a href="https://www.medeo.app/"><img src="assets/logos/medeo.png" width="104" alt="Medeo" /></a></td>
+    <td align="center"><a href="https://memu.pro/"><img src="assets/logos/memu.png" width="104" alt="memU" /></a></td>
+    <td align="center"><a href="https://mizzen.top/"><img src="assets/logos/mizzen-ai.png" width="104" alt="Mizzen AI" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://molypix.ai/"><img src="assets/logos/molypix.png" width="104" alt="MolyPix.AI" /></a></td>
+    <td align="center"><a href="https://narya.ai/"><img src="assets/logos/narya.png" width="104" alt="Narya.ai" /></a></td>
+    <td align="center"><a href="https://nomofly.com/"><img src="assets/logos/nomofly.png" width="104" alt="Nomofly" /></a></td>
+    <td align="center"><a href="https://openagents.org/"><img src="assets/logos/openagents.png" width="104" alt="OpenAgents" /></a></td>
+    <td align="center"><a href="https://opencreator.io/"><img src="assets/logos/opencreator.png" width="104" alt="OpenCreator" /></a></td>
+    <td align="center"><a href="https://www.orcarouter.ai/"><img src="assets/logos/orcarouter.png" width="104" alt="OrcaRouter" /></a></td>
+    <td align="center"><a href="https://persom.ai/"><img src="assets/logos/persom.png" width="104" alt="Persom" /></a></td>
+    <td align="center"><a href="https://questflow.ai/"><img src="assets/logos/questflow.png" width="104" alt="Questflow" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://www.ring2.ai/"><img src="assets/logos/ring2.png" width="104" alt="Ring2.ai" /></a></td>
+    <td align="center"><a href="https://second.me/"><img src="assets/logos/second-me.png" width="104" alt="Second Me" /></a></td>
+    <td align="center"><a href="https://www.sensetime.com/"><img src="assets/logos/sensetime.png" width="104" alt="SenseTime 商汤科技" /></a></td>
+    <td align="center"><a href="https://xiaohuanxiong.com/"><img src="assets/logos/xiaohuanxiong.png" width="104" alt="商汤小浣熊 SenseTime Raccoon" /></a></td>
+    <td align="center"><a href="https://www.sheet0.com/"><img src="assets/logos/sheet0.png" width="104" alt="Sheet0" /></a></td>
+    <td align="center"><a href="https://www.sparklab.city/"><img src="assets/logos/spark-lab.png" width="104" alt="Spark Lab" /></a></td>
+    <td align="center"><a href="https://spatialwalk.top/"><img src="assets/logos/spatialwalk.png" width="104" alt="SpatialWalk" /></a></td>
+    <td align="center"><a href="https://storyflow.so/"><img src="assets/logos/storyflow.png" width="104" alt="Storyflow" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/logos/synapuff.png" width="104" alt="SYNAPUFF" /></td>
+    <td align="center"><a href="https://www.tanka.ai/"><img src="assets/logos/tanka.png" width="104" alt="Tanka" /></a></td>
+    <td align="center"><a href="https://teable.ai/"><img src="assets/logos/teable.png" width="104" alt="Teable" /></a></td>
+    <td align="center"><a href="https://www.testsprite.com/"><img src="assets/logos/testsprite.png" width="104" alt="TestSprite" /></a></td>
+    <td align="center"><a href="https://www.tinyfish.ai/"><img src="assets/logos/tinyfish.png" width="104" alt="TinyFish" /></a></td>
+    <td align="center"><a href="https://traceroot.ai/"><img src="assets/logos/traceroot.png" width="104" alt="TraceRoot" /></a></td>
+    <td align="center"><a href="https://trickle.so/"><img src="assets/logos/trickle.png" width="104" alt="Trickle" /></a></td>
+    <td align="center"><a href="https://www.verdent.ai/"><img src="assets/logos/verdent.png" width="104" alt="Verdent" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://noonwake.com/"><img src="assets/logos/noonwake.png" width="104" alt="万象有灵 NoonWake" /></a></td>
+    <td align="center"><a href="https://wegic.ai/"><img src="assets/logos/wegic.png" width="104" alt="Wegic" /></a></td>
+    <td align="center"><a href="https://zopia.ai/"><img src="assets/logos/zopia.png" width="104" alt="Zopia" /></a></td>
+  </tr>
+</table>
 
 ---
 
